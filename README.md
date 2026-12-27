@@ -1,2 +1,5 @@
 # Alblindo
-Official Al Blindo ($BLINDO) token metadata.
+
+Official Alblindo ($BLINDO) token project.
+
+Pale and Proud.
